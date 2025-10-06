@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna's Personal Page</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #d4a1ff, #a1c4fd);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+        }
+
+        section {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hi, I'm Luna 唐月妍 🌙</h1>
+        <p>Welcome to my personal webpage!</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I'm a graduate  student from Nanyang Technological University, passionate about data analysis and technology. And I’m currently exploring how AI
+            and analytics can transform the business world.</p>
+
+        <h2>Interests</h2>
+        <p>I enjoy exploring new cities, learning new software, and watching movies. My favorite film is <em>I Belonged
+                to You</em>, and my favorite artist is Jay Chou 🎵.</p>
+
+        <h2>Goals</h2>
+        <p>I aspire to become a business analyst who can use data to solve real-world problems and create positive
+            impact through innovation.</p>
+        <h2>My Photos</h2>
+        <div class="gallery">
+        <img src="images/image1.jpeg" alt="Luna photo 1">
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Luna. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
